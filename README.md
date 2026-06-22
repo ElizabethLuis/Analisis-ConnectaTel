@@ -1,11 +1,12 @@
 # Analisis-ConnectaTel
 Evaluación del comportamiento de los clientes de una empresa de telecomunicaciones en Latinoamérica, ConnectaTel.
-El dataset `S7_Version_Estudiante_Project_ConectaTel` contiene datos de clientes con valores faltantes, outeliers, sentinels, limpieza realizada, histogramas y boxplots para comparar el uso de los planes 'Básico' y 'Premium' de los usuarios en los rangos de edad.
+El dataset `S7_Version_Estudiante_Project_ConectaTel` contiene datos de clientes con valores faltantes, outeliers, sentinels, limpieza realizada, histogramas y boxplots para comparar el uso de los planes 'Básico' y 'Premium' de los usuarios según los rangos de edad.
 ## Contenido del repositorio
 → Notebook principal con limpieza, distribuciones, outliers y conclusiones.
 ## ▶ Cómo abrir el notebook en Google Colab
 Haz click en el siguiente botón:
 https://colab.research.google.com/drive/170meCZvDAAat35fI7baU7XRrqDdD4oRL
+
 O:
 Abre el archivo `.ipynb` en GitHub
 ## 📘 Cómo reproducir el análisis
